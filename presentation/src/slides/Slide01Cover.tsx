@@ -48,7 +48,7 @@ const PortraitAvatar: React.FC<{
           src={src}
           alt={name}
           onError={() => setMissing(true)}
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover object-top"
         />
       ) : (
         <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-b from-white/[0.05] to-transparent">
