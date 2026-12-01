@@ -150,7 +150,7 @@ export const Slide01Cover: React.FC<SlideProps> = ({ isActive }) => {
               src={LEADER.photo}
               name={LEADER.name}
               initials={LEADER.initials}
-              sizeClass="w-20 h-20 md:w-24 md:h-24"
+              sizeClass="w-24 h-24 md:w-32 md:h-32"
               ringClass="border-2 border-violet-400 shadow-[0_0_20px_rgba(167,139,250,0.45)]"
             />
             <div className="min-w-0">
