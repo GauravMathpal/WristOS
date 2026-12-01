@@ -74,7 +74,7 @@ Our breakthrough was simple: build a **personalised AI OS** where user-controlle
 
 **WRISTOS — Your Personal Intelligence, On Your Wrist.**
 
-As you can see in the flow on screen: the **smartphone acts as the Intelligence Centre**, handling Google Gemini AI, voice interaction, and persistent memory; **BLE GATT sync** keeps both devices connected; and the **smartwatch serves as the calm, distraction-free interface** for three-second glances and silent haptic cues.
+As you can see in the flow on screen: the **smartphone acts as the Intelligence Centre**, handling Google's AI, voice interaction, and persistent memory; **BLE GATT sync** keeps both devices connected; and the **smartwatch serves as the calm, distraction-free interface** for three-second glances and silent haptic cues.
 
 Our core USP is the unified software and personalised AI experience — not just hardware.
 

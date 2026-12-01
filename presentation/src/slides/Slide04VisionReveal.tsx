@@ -64,7 +64,7 @@ export const Slide04VisionReveal: React.FC<SlideProps> = ({ isActive }) => {
               <div className="text-[10px] font-mono uppercase tracking-widest text-violet-300">
                 Intelligence Centre
               </div>
-              <div className="text-sm md:text-base font-bold text-white">Phone runs Gemini AI &amp; Memory</div>
+              <div className="text-sm md:text-base font-bold text-white">Phone runs Google&rsquo;s AI &amp; Memory</div>
             </div>
           </div>
 
