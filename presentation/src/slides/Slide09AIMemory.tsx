@@ -91,7 +91,7 @@ export const Slide09AIMemory: React.FC<SlideProps> = ({ isActive }) => {
     >
       <SlideHeader
         kicker="08 / PERSONALISED GEMINI AI & KNOWLEDGE VAULT"
-        speaker="Daksh Jain"
+        speaker="Atharv Santosh Gaikwad"
         slideNumber={9}
       />
 

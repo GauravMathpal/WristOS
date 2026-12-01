@@ -141,7 +141,7 @@ export const Slide08FocusTasks: React.FC<SlideProps> = ({ isActive }) => {
       </div>
 
       <div className="flex items-center justify-between text-[11px] font-mono text-slate-500">
-        <span>COMPANION TASKS + WATCH FOCUS &amp; CHECKLIST</span>
+        <span>HANDOFF → ATHARV (GEMINI AI &amp; KNOWLEDGE VAULT)</span>
         <span>08 / 12</span>
       </div>
     </div>

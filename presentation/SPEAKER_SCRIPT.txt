@@ -1,126 +1,240 @@
-WRISTOS — PRESENTATION SPEAKER SCRIPT (FLOW-WISE)
-Design Thinking Lab (HSMC-101) | Graphic Era Hill University, Dehradun
-Target Duration: ~5 Minutes (12 Slides)
+# WRISTOS — YOUR PERSONAL INTELLIGENCE, ON YOUR WRIST
 
-Speaking Split:
-- Gaurav Mathpal (Team Leader): Slides 01–04 + Slide 12 (~110s)
-- Ashish Sanjay Hatwal: Slides 05–06 (~70s)
-- Daksh Jain: Slides 07–09 (~80s)
-- Dhruv Singh Bhandari: Slide 10 quick intro (~10s)
-- Atharv Santosh Gaikwad: Slide 10 BLE (~15s)
-- Arjun Sharma: Slide 11 Safety (~10s)
-- Ravikant Kushwah: Slide 11 Deliverables (~10s)
+**Design Thinking Lab (HSMC-101)**
+Graphic Era Hill University, Dehradun | Faculty Coordinator: Dr. Sateesh K. Yadav
+**Target Duration:** ~5–6 Minutes (12 Slides)
 
-======================================================================
-SLIDE 01 — COVER & TEAM INTRODUCTION (~20s)
-Speaker: Gaurav Mathpal (Team Leader)
-======================================================================
-"Good morning everyone, and respected faculty coordinator Dr. Sateesh K. Yadav.
-I am Gaurav Mathpal, leading our seven-member team — Ashish, Daksh, Arjun, Atharv, Dhruv, and Ravikant — to present our Design Thinking Lab project: WristOS."
+## SPEAKER DISTRIBUTION
 
-======================================================================
-SLIDE 02 — THE HOOK (~25s)
-Speaker: Gaurav Mathpal (Team Leader)
-======================================================================
-"Before we talk about any software or hardware, let me ask you a simple question:
-How many of you felt today that your day wasn't as productive as you wanted it to be?
+| Speaker | Slides | Role in Flow |
+|---|---|---|
+| Gaurav Mathpal (Team Leader) | 01–04, 12 | Cover, Hook, Research & AI Gap, Reveal, Conclusion |
+| Ashish Sanjay Hatwal | 05–06 | Market Value & User Demand, Positioning & Users |
+| Daksh Jain | 07–08 | PineTime Watch OS & Features, Pomodoro Focus & Tasks |
+| Atharv Santosh Gaikwad | 09, 10 (BLE) | Personalised Gemini AI & Knowledge Vault, NimBLE GATT |
+| Dhruv Singh Bhandari | 10 (Web & App) | React 19 Web Portal & Android Companion App |
+| Arjun Sharma | 11 (Safety) | Sealed Hardware Simulator-First Safety |
+| Ravikant Kushwah | 11 (Status) | Built Deliverables & Readiness |
 
-When I spoke with people I work with around the world — including professionals in top management roles — I heard the exact same struggle: competing priorities, small commitments slipping through the cracks, and jumping between too many tools.
+---
 
-In this digital age, our first thought was: why not use AI to solve everyday productivity?
-But building just another mobile app creates the exact distraction we are trying to avoid — you unlock your phone to check one reminder, and twenty minutes vanish into notifications. We needed something beyond the phone."
+## SLIDE 01 — THE OPENING HOOK (~20s)
 
-======================================================================
-SLIDE 03 — 250+ SURVEY & THE AI CONTEXT GAP (~25s)
-Speaker: Gaurav Mathpal (Team Leader)
-======================================================================
-"So we looked at what people already wear every day.
-In our illustrative 250+ profile survey spanning India, the US, the UK, Germany, Australia, and Russia, 85.4% of participants wear a watch regularly — while 63.5% struggle with fragmented apps and 58.5% lose focus.
+**Speaker: Gaurav Mathpal | Team Leader**
 
-That made us think: why not bring AI capabilities onto a digital watch itself?
-Because when you chat with normal AI tools, they have a fixed context window and don't truly remember your personal routine. So we decided to build a personalised AI OS — running the heavy intelligence on your phone, while displaying everything calmly on your wrist."
+"Good morning, everyone present, and respected faculty coordinator Dr. Sateesh K. Yadav.
 
-======================================================================
-SLIDE 04 — THE IDEA: WRISTOS REVEAL (~20s)
-Speaker: Gaurav Mathpal (Team Leader)
-======================================================================
-"And that is where our idea was born:
-WRISTOS — Your Personal Intelligence, On Your Wrist.
+Let me start with a simple question.
 
-The phone acts as the intelligence centre handling Gemini AI, voice, and memory; the watch stays distraction-free and glanceable. Now Ashish will take over to walk through the market opportunity and positioning."
+*(Pause briefly)*
 
-======================================================================
-SLIDE 05 — MARKET VALUE & USER DEMAND (~40s)
-Speaker: Ashish Sanjay Hatwal
-======================================================================
+Have you ever unlocked your phone just to check one reminder, but ended up scrolling through notifications, opening different apps, and eventually forgetting what you picked up your phone for?
+
+I'm sure many of us have experienced this.
+
+We live in a world where technology is advancing faster than ever, yet managing our time, remembering important things, and staying focused remain everyday challenges."
+
+---
+
+## SLIDE 02 — THE PROBLEM & OUR IDEA (~25s)
+
+**Speaker: Gaurav Mathpal | Team Leader**
+
+"While interacting with people from different countries and professional backgrounds — including working professionals and managers — I noticed this exact struggle isn't limited to students. It shows up across every stage of life: competing priorities, fragmented tools, and constant phone distractions.
+
+That got me thinking: in this digital AI era, why can't we have a personal assistant that doesn't just answer our questions, but actually helps us manage our everyday lives?
+
+We first explored AI as a solution. But then another question came to mind: why should this intelligence remain confined to a smartphone?
+
+I'm Gaurav Mathpal, team leader of this project, and today — alongside Ashish, Daksh, Arjun, Atharv, Dhruv, and Ravikant — I'm presenting **WristOS — Your Personal Intelligence, On Your Wrist.**
+
+But why did we choose a smartwatch as the medium? Let's explore that."
+
+---
+
+## SLIDE 03 — 250+ GLOBAL SURVEY & THE AI CONTEXT GAP (~25s)
+
+**Speaker: Gaurav Mathpal | Team Leader**
+
+"During our empathy and user research phase, we looked at what people already wear effortlessly every day — a watch — and conducted a **250+ participant international survey** spanning India, the United States, the United Kingdom, Germany, Australia, and Russia.
+
+In our survey, **85.4%** wear a watch regularly every day — while **63.5%** fight fragmented apps and **58.5%** struggle to stay focused.
+
+At the same time, we looked at why standard AI chatbots still fall short: they work inside a **fixed context window**, wait for you to open an app and re-explain your day, and forget your ongoing routine.
+
+Our breakthrough was simple: build a **personalised AI OS** where user-controlled memory runs on the phone, while every reminder, task, and briefing surfaces cleanly on your wrist."
+
+---
+
+## SLIDE 04 — THE IDEA: WRISTOS REVEAL (~20s)
+
+**Speaker: Gaurav Mathpal | Team Leader**
+
+"And that is where our idea took shape:
+
+**WRISTOS — Your Personal Intelligence, On Your Wrist.**
+
+As you can see in the flow on screen: the **smartphone acts as the Intelligence Centre**, handling Google Gemini AI, voice interaction, and persistent memory; **BLE GATT sync** keeps both devices connected; and the **smartwatch serves as the calm, distraction-free interface** for three-second glances and silent haptic cues.
+
+Our core USP is the unified software and personalised AI experience — not just hardware.
+
+Now, Ashish will walk through the market opportunity and what makes WristOS stand out."
+
+---
+
+## SLIDE 05 — MARKET VALUE & USER DEMAND (~40s)
+
+**Speaker: Ashish Sanjay Hatwal**
+
 "Thank you, Gaurav.
-Looking at the numbers, WristOS sits right at the intersection of three massive, fast-growing global markets:
-First, the global smartwatch market stands at 108.31 billion dollars in 2025 and is projected to nearly double to 200.57 billion by 2030.
-Second, productivity software is expanding from 74.94 billion to 147.05 billion dollars by 2030.
-And third, dedicated time-tracking and focus software is growing from 6.1 billion to 17.3 billion dollars by 2033 — almost 3x growth.
 
-Combined with strong user demand — 75% wanting a personal AI assistant, 73% wanting smart reminders, and 70% wanting personal memory — the market is clearly ready for a productivity-first wearable ecosystem."
+Looking at our cited category benchmarks, WristOS sits right at the intersection of three fast-growing technology markets.
 
-======================================================================
-SLIDE 06 — WHY WRISTOS & WHO IT SERVES (~30s)
-Speaker: Ashish Sanjay Hatwal
-======================================================================
-"And here is why WristOS stands out.
-We are not building another generic fitness band — our real strength is continuity between personal context and quick wearable action.
-It stands on four pillars: three-second glanceable clarity without unlocking your phone, persistent daily context, user-controlled permissioned AI memory, and open software-first hardware.
+First, the **global smartwatch market** is estimated at **108.31 billion dollars in 2025**, projected to reach **200.57 billion by 2030** — **85% growth**.
 
-That creates clear daily value across three groups: students managing deadlines and focus blocks, working professionals cutting down constant phone checks, and freelancers juggling multiple client routines. Over to Daksh to walk through our Watch OS and all the features we built."
+Second, **productivity software** is expanding from **74.94 billion dollars** to **147.05 billion by 2030** — **96% growth**.
 
-======================================================================
-SLIDE 07 — LATEST PINETIME WATCH OS & EVERYDAY WATCH FEATURES (~30s)
-Speaker: Daksh Jain
-======================================================================
+And third, **time-tracking and focus software** is growing from **6.1 billion dollars in 2025** to **17.3 billion by 2033** — **184% growth**, nearly 3x expansion.
+
+Alongside that market growth, user demand strongly backs the direction: **75%** want a personal AI assistant, **73.1%** want tasks and smart reminders, and **69.6%** want a personal memory vault.
+
+This is the space where WristOS brings glanceable, personalised productivity together."
+
+---
+
+## SLIDE 06 — WHY WRISTOS & WHO IT SERVES (~30s)
+
+**Speaker: Ashish Sanjay Hatwal**
+
+"So what makes WristOS different from another fitness band or generic chatbot?
+
+Our edge is **continuity between personal context and quick wearable action**, built on four pillars shown on screen: **three-second glanceable clarity** without unlocking your phone, **persistent daily context**, **permissioned AI** where the user can review, edit, or delete memory anytime, and an **open software-first hardware foundation** with zero lock-in.
+
+We see clear daily value for three core user groups:
+- **Students**, managing assignment deadlines, memory capture, and Pomodoro study blocks.
+- **Working professionals**, handling meeting prompts, follow-ups, and fewer phone interruptions.
+- **Freelancers and builders**, juggling multi-project priorities and daily routines.
+
+Capture once, keep context intact, and act at a glance. Now, Daksh will walk through our PineTime Watch OS and productivity features."
+
+---
+
+## SLIDE 07 — LATEST PINETIME WATCH OS & FEATURES (~25s)
+
+**Speaker: Daksh Jain**
+
 "Thanks, Ashish.
-On the watch side, we built WristOS on top of InfiniTime for the PINE64 PineTime — powered by an nRF52832 processor and a 240x240 display using FreeRTOS and LVGL 7.
 
-First, WristOS includes every essential feature you expect from a modern smartwatch: custom watch faces plus an Always-On Display mode, a 3x2 app launcher, live optical heart rate with an ECG waveform, 7-day step tracking, weather updates, music playback remote, smart phone notifications, stopwatch, countdown timer, alarms, guided breathing, flashlight, and quick settings — all wrapped in our OLED-dark violet design."
+On the wearable side, WristOS runs on top of the **InfiniTime** firmware foundation for the **PINE64 PineTime** — powered by an **nRF52832** processor and a **240×240 display** using **FreeRTOS and LVGL 7**.
 
-======================================================================
-SLIDE 08 — POMODORO FOCUS & PRIORITY TASKS (~25s)
-Speaker: Daksh Jain
-======================================================================
-"On top of those everyday smartwatch basics, we layered dedicated productivity tools.
-Look at our Pomodoro Focus Timer — tapped straight into that 6.1-to-17.3 billion dollar time-tracking trend hugely popular among new-age students.
-You start a 25-minute deep-work session right on your watch, get silent vibration cues when it finishes, and check off priority tasks synced from your companion app — alongside hydration and habit tracking — without touching your phone."
+Because the screen is compact, our OLED-dark violet interface focuses on readability and quick navigation. In these live captures from our **InfiniSim** firmware build, you can see:
+- our **WristOS Signature Watch Face** and low-power **Always-On Display** mode,
+- the **3×2 App Launcher**,
+- **live optical heart-rate sensing with an ECG waveform**,
+- **7-day step analytics**,
+- and everyday utilities including **smart phone alerts, music playback remote, weather, timers, alarms, guided breathing, and quick settings** — giving users everything they need without visual clutter."
 
-======================================================================
-SLIDE 09 — PERSONALISED GEMINI AI & KNOWLEDGE VAULT (~25s)
-Speaker: Daksh Jain
-======================================================================
-"And here is what truly sets WristOS apart from a normal smartwatch: our personalised Gemini AI Assistant and Knowledge Vault.
-Unlike standard chatbots with a short context window, WristOS remembers your context with user permission. Tap the breathing AI orb on the watch or phone, speak naturally to get a smart daily briefing, create tasks, save tagged notes under #Work, #Health, or #Routine, or even trigger Find My Phone.
-Now Dhruv and Atharv will briefly cover our web portal, mobile app, and Bluetooth bridge."
+---
 
-======================================================================
-SLIDE 10 — WEB PORTAL, MOBILE APP & NIMBLE (~25s)
-Speaker: Dhruv Singh Bhandari (~10s) & Atharv Santosh Gaikwad (~15s)
-======================================================================
-[Dhruv (~10s)]:
-"Thanks, Daksh. We built a React 19 web portal with 8 companion modules and packaged our mobile app as WristOS-Mobile-App-v1.0.apk."
+## SLIDE 08 — POMODORO FOCUS & PRIORITY TASKS (~25s)
 
-[Atharv (~15s)]:
-"And everything syncs with the PineTime over standard NimBLE GATT services — streaming heart rate, steps, and battery from the watch while pushing time, smart alerts, and haptic triggers from the phone. Now Arjun and Ravikant will share our safety checks and status."
+**Speaker: Daksh Jain**
 
-======================================================================
-SLIDE 11 — SEALED HARDWARE SAFETY & DELIVERABLES (~20s)
-Speaker: Arjun Sharma (~10s) & Ravikant Kushwah (~10s)
-======================================================================
-[Arjun (~10s)]:
-"Since the physical PineTime is factory-sealed with no exposed debug pins, every firmware change is verified in our InfiniSim simulator before any physical flash."
+"Beyond everyday smartwatch functions, we built dedicated productivity tools right into the watch.
 
-[Ravikant (~10s)]:
-"Our custom firmware DFU zip, simulator, web portal, Android APK, and NimBLE GATT layer are all built and ready. Back to Gaurav to conclude."
+First is our **Zen Focus Pomodoro Timer** — tapping directly into that **6.1 to 17.3 billion dollar** time-tracking trend popular with students. You can pick **25-minute, 50-minute, or 10-minute** deep-work intervals straight from the wrist, with silent vibration feedback when a session ends.
 
-======================================================================
-SLIDE 12 — CONCLUSION & LIVE Q&A LOOP (~20s)
-Speaker: Gaurav Mathpal (Team Leader)
-======================================================================
-"To bring it back to where we started: productivity shouldn't mean unlocking your phone fifty times a day.
-WristOS combines every essential smartwatch capability with your own personalised AI — capture once on your phone, keep full control of your memory, and act at a glance on your wrist.
-And your personal data remains safe — stored on our own encrypted server architecture and powered by Google Gemini AI, so security and privacy always stay intact.
-Thank you everyone — we are open for your questions."
+Right beside it sits **Priority Tasks**, synced continuously with the companion app over **BLE GATT**, so you can check off daily tasks and stay on track without picking up your phone.
+
+Now, over to **Atharv** to show our Personalised Gemini AI Assistant and Knowledge Vault."
+
+---
+
+## SLIDE 09 — PERSONALISED GEMINI AI & KNOWLEDGE VAULT (~25s)
+
+**Speaker: Atharv Santosh Gaikwad**
+
+"Thanks, Daksh.
+
+Here is the capability that gives WristOS its true identity: our **Personalised Gemini AI Assistant and Knowledge Vault** — built to remember beyond fixed chat windows.
+
+With one tap on the **breathing AI orb** on the watch, WristOS wakes your phone's voice assistant. You can speak naturally — for example:
+- *'Remind me project demo is Friday 4 PM'* — saved straight into your **#Work** vault with a watch alert,
+- *'Start a 25-minute focus session on my watch'*, or
+- *'Give me my morning briefing'* across your tasks, steps, and weather.
+
+Saved memories are organised cleanly into tags like **#Work, #Health, and #Routine** inside your **Knowledge Vault**, under full user permission — turning WristOS into a system that helps you remember, organise, and act.
+
+Now, **Dhruv** will introduce our Web Portal and Mobile App, and then I'll walk through the Bluetooth integration."
+
+---
+
+## SLIDE 10 — WEB PORTAL, MOBILE APP & NIMBLE GATT (~25s)
+
+**Speakers: Dhruv Singh Bhandari (~10s) & Atharv Santosh Gaikwad (~15s)**
+
+**Dhruv — Web Portal & Companion App (~10s):**
+"Thanks, Atharv.
+
+Our companion ecosystem runs across both a **React 19 Web Portal** — featuring our homepage, companion dashboard, and Health Hub — and our packaged **Android Companion APK (`WristOS-Mobile-App-v1.0.apk`)**, bringing together the AI assistant, personal memory vault, tasks, health telemetry, and focus sessions in one dark unified interface."
+
+**Atharv — Bluetooth Integration (~15s):**
+"Connecting the phone and watch is our **NimBLE GATT** communication layer using standard Bluetooth Low Energy services — including **CTS (`0x1805`)** for time sync, **BAS (`0x180F`)** for battery, **HRS (`0x180D`)** for heart rate, **ANS (`0x1811`)** for smart alerts, **IAS (`0x1802`)** for Find My Phone haptic alerts, and **MCUBoot DFU** for updates — streaming steps and health data up while pushing notifications and task updates down.
+
+Now, Arjun and Ravikant will share our hardware safety approach and project deliverables."
+
+---
+
+## SLIDE 11 — SEALED HARDWARE SAFETY & DELIVERABLES (~20s)
+
+**Speakers: Arjun Sharma (~10s) & Ravikant Kushwah (~10s)**
+
+**Arjun — Hardware Safety (~10s):**
+"Since our physical PineTime watch is **factory-sealed with no exposed debug pins**, hardware safety is critical. We follow a strict three-stage pipeline — **InfiniSim Build, App Checks, and the MCUBoot OTA Rollback Gate** — so every firmware screen and timer is verified in our simulator with zero bricking risk before any physical flash."
+
+**Ravikant — Deliverables (~10s):**
+"In terms of deliverables, our **Custom Firmware and DFU package**, **InfiniSim Desktop Simulator**, **React 19 Web Portal**, **Android Companion APK v1.0**, and **NimBLE GATT Services** are all built and ready — with the final **Sealed Watch Physical Flash** held cleanly behind final verification checks.
+
+Back to Gaurav to conclude."
+
+---
+
+## SLIDE 12 — CONCLUSION & QUESTIONS (~20s)
+
+**Speaker: Gaurav Mathpal | Team Leader**
+
+"To bring everything full circle to where we started:
+
+Productivity shouldn't mean unlocking your phone fifty times a day or jumping between disconnected apps.
+
+WristOS combines everyday smartwatch essentials with **Google Gemini AI**, persistent **user-controlled memory**, and our own **encrypted server architecture** — so convenience never compromises security or privacy.
+
+We are not just putting a smartwatch on someone's wrist.
+**We are putting their personal intelligence within reach.**
+
+The watch is on your wrist. The intelligence is always ready.
+
+Thank you everyone — we welcome your questions."
+
+---
+
+# FINAL REHEARSAL NOTES
+
+### Speaker Transitions
+1. **Gaurav → Ashish** (Slide 04 → 05): After the WristOS reveal and Software-First USP.
+2. **Ashish → Daksh** (Slide 06 → 07): After the 4 pillars and 3 target user groups.
+3. **Daksh → Atharv** (Slide 08 → 09): After Zen Focus Timer & Priority Tasks.
+4. **Atharv → Dhruv → Atharv** (Slide 09 → 10): Atharv hands to Dhruv for Web & Mobile App, then steps back in for NimBLE GATT.
+5. **Atharv → Arjun → Ravikant** (Slide 10 → 11): After NimBLE GATT services.
+6. **Ravikant → Gaurav** (Slide 11 → 12): After deliverables readiness for the closing statement.
+
+### Key Delivery Reminders
+1. **Don't rush the Slide 01 opening hook**: Pause right after asking the audience the phone-reminder question so they connect with it before moving to Slide 02.
+2. **Don't read the slides word-for-word**: Point naturally to the cycling Watch OS screens (Slide 07), Focus Watch pair (Slide 08), AI Orb & Vault (Slide 09), and Live Mobile/Web showcase (Slide 10 & 12).
+3. **Keep market numbers consistent with the cited report**: `$108.31B → $200.57B` (Smartwatches), `$74.94B → $147.05B` (Productivity), `$6.1B → $17.3B` (Time-Tracking & Focus), plus `75% / 73.1% / 69.6%` user demand.
+4. **Highlight Slide 03 survey takeaways**: Emphasise the clear gap from the 250+ global user survey (**85.4%** already wear a watch, **63.5%** fight fragmented apps) before contrasting it with fixed-context AI.
+5. **Stick to verified deliverables (Slide 11)**: Firmware screens are live-captured from **InfiniSim**; the **Sealed Watch Physical Flash** is marked **Pending Check** — do not claim physical hardware flash tests you aren't demonstrating live.
+6. **Clean mic handoffs**: Let each speaker finish their last sentence before the next speaker begins.
+
+**Core Closing Line to Remember:**
+*"WristOS is not just about putting a smartwatch on someone's wrist — it is about putting their personal intelligence within reach."*

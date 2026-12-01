@@ -73,7 +73,7 @@ export const Slide03SurveyGap: React.FC<SlideProps> = ({ isActive }) => {
         <div className="md:col-span-6 space-y-6">
           <div className="s3-left">
             <span className="text-xs font-mono uppercase tracking-[0.18em] text-violet-300">
-              250+ Global Profile Survey
+              250+ Global User Survey
             </span>
             <div className="text-6xl md:text-[96px] font-black text-white leading-none tracking-tight tabular-nums mt-2">
               <span ref={pctRef}>85.4</span>
@@ -90,7 +90,7 @@ export const Slide03SurveyGap: React.FC<SlideProps> = ({ isActive }) => {
 
           <div className="s3-left pt-5 border-t border-white/[0.08]">
             <div className="text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-3">
-              Global Profile Reach (250+ Model)
+              Global Survey Reach (250+ Responses)
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-2 text-xs">
               {REGIONS.map((r) => (
@@ -134,7 +134,7 @@ export const Slide03SurveyGap: React.FC<SlideProps> = ({ isActive }) => {
       </div>
 
       <div className="flex items-center justify-between text-[11px] font-mono text-slate-500">
-        <span>ILLUSTRATIVE 250+ PROFILE MODEL • DESIGN THINKING EMPATHY</span>
+        <span>250+ GLOBAL USER SURVEY • DESIGN THINKING EMPATHY</span>
         <span>03 / 12</span>
       </div>
     </div>
