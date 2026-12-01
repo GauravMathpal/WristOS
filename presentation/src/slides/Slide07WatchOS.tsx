@@ -60,7 +60,6 @@ const WATCH_SCREENS = [
 
 export const Slide07WatchOS: React.FC<SlideProps> = ({ isActive }) => {
   const rootRef = useRef<HTMLDivElement>(null)
-  const imgRef = useRef<HTMLImageElement>(null)
   const tlRef = useRef<gsap.core.Timeline | null>(null)
   const [idx, setIdx] = useState(0)
 
@@ -99,15 +98,6 @@ export const Slide07WatchOS: React.FC<SlideProps> = ({ isActive }) => {
     return () => clearInterval(timer)
   }, [isActive])
 
-  useEffect(() => {
-    if (!imgRef.current) return
-    gsap.fromTo(
-      imgRef.current,
-      { opacity: 0.3, scale: 0.95 },
-      { opacity: 1, scale: 1, duration: 0.35, ease: 'power2.out' }
-    )
-  }, [idx])
-
   const screen = WATCH_SCREENS[idx]
 
   return (
@@ -122,7 +112,7 @@ export const Slide07WatchOS: React.FC<SlideProps> = ({ isActive }) => {
         <div className="md:col-span-5 s7w-watch flex flex-col items-center">
           <div className="relative flex flex-col items-center">
             <div
-              className="absolute -inset-12 rounded-full blur-2xl opacity-45 pointer-events-none"
+              className="absolute -inset-12 rounded-full blur-2xl opacity-45 pointer-events-none transform-gpu"
               style={{
                 background: 'radial-gradient(circle, rgba(167,139,250,0.45), transparent 70%)',
               }}
@@ -131,13 +121,22 @@ export const Slide07WatchOS: React.FC<SlideProps> = ({ isActive }) => {
             <div className="relative flex items-center">
               <div className="w-2 h-10 md:h-12 bg-slate-500 rounded-l-md -mr-0.5" />
               <div className="p-4 md:p-5 rounded-[36px] md:rounded-[44px] bg-gradient-to-b from-[#252232] to-[#0f0d16] border-2 border-white/20 shadow-[0_30px_70px_rgba(0,0,0,0.9)]">
-                <div className="w-52 h-52 md:w-[268px] md:h-[268px] rounded-[20px] md:rounded-[24px] overflow-hidden bg-black border border-violet-400/30">
-                  <img
-                    ref={imgRef}
-                    src={screen.image}
-                    alt={screen.title}
-                    className="w-full h-full object-cover"
-                  />
+                <div className="relative w-52 h-52 md:w-[268px] md:h-[268px] rounded-[20px] md:rounded-[24px] overflow-hidden bg-black border border-violet-400/30">
+                  {WATCH_SCREENS.map((s, i) => (
+                    <img
+                      key={s.id}
+                      src={s.image}
+                      alt={s.title}
+                      loading="eager"
+                      decoding="async"
+                      aria-hidden={i !== idx}
+                      className={`absolute inset-0 w-full h-full object-cover transition-[opacity,transform] duration-300 ease-out will-change-[opacity,transform] ${
+                        i === idx
+                          ? 'opacity-100 scale-100 z-10'
+                          : 'opacity-0 scale-[0.98] z-0 pointer-events-none'
+                      }`}
+                    />
+                  ))}
                 </div>
               </div>
             </div>
