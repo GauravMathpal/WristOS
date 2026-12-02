@@ -9,7 +9,7 @@
 - **Memory Footprint**:
   - **FLASH**: 441,344 bytes / 474,632 bytes (**92.99% used**, 33,288 bytes safe headroom)
   - **RAM**: 24,204 bytes / 65,536 bytes (**36.93% used**, 41,332 bytes safe headroom)
-- **DFU Artifact**: [`firmware/build/src/pinetime-mcuboot-app-dfu-1.16.0.zip`](file:///Users/gauravm/Projects/WristOS/firmware/build/src/pinetime-mcuboot-app-dfu-1.16.0.zip)
+- **DFU Artifact**: `firmware/build/src/pinetime-mcuboot-app-dfu-1.16.0.zip`
 
 ---
 

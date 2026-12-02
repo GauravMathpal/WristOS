@@ -12,7 +12,7 @@ WristOS is an AI-powered personal assistant ecosystem: Android phone app (brain)
 - **Android:** Kotlin, Jetpack Compose, MVVM, Min SDK API 26
 - **Local Storage:** Room Database, DataStore
 - **Backend:** Supabase PostgreSQL (free tier), Supabase Auth, Supabase Edge Functions
-- **AI:** Google Gemini API (~₹700 balance — use wisely)
+- **AI:** Google Gemini API (or Offline Smart NLP Engine)
 - **Watch:** PineTime + InfiniTime firmware, Android BLE APIs
 - **Version Control:** Git, GitHub (private repo "WristOS")
 
@@ -76,7 +76,7 @@ core/
 
 ## Current Status
 - **Date:** 2026-11-15
-- **Project dir:** `/Users/gauravm/Projects/WristOS` (empty)
+- **Project dir:** `WristOS`
 - **Environment:** Java 17 ✅, Git ✅, ADB ✅
 - **BLOCKER:** Android Studio not installed, no Android SDK
 - **Next action:** Install Android Studio, then create the project

@@ -78,7 +78,7 @@ ninja pinetime-mcuboot-app
 
 ### Clone InfiniSim:
 ```bash
-cd /Users/gauravm/Projects/WristOS
+cd <path-to-WristOS>
 git clone --recursive https://github.com/InfiniTimeOrg/InfiniSim.git simulator
 ```
 
