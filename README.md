@@ -1,122 +1,184 @@
-# WristOS™ — Modern Smartwatch Firmware & Ecosystem
+<div align="center">
 
-![WristOS Banner](firmware/src/resources/images/pine_logo.png)
+<img src="presentation/public/wristos-brand-horizontal-dark.png" alt="WristOS Logo" width="460" />
 
-> **WristOS** is a next-generation, luxury-inspired, battery-efficient operating system firmware for the **PINE64 PineTime** smartwatch ($240 \times 240$ display, Nordic nRF52832 ARM Cortex-M4F), accompanied by a real-time **Web Companion** and native **Android Companion** application.
+<h3>Your Personal Intelligence, On Your Wrist.</h3>
+
+<p>
+  An end-to-end smartwatch &amp; ambient AI ecosystem uniting custom <strong>C++17 FreeRTOS + LVGL 7</strong> firmware for the <strong>PINE64 PineTime</strong> with a <strong>React 19 Web Companion</strong>, native <strong>Kotlin Android App</strong>, and <strong>NimBLE GATT</strong> sync.
+</p>
+
+<p>
+  <a href="https://wrist-os-umber.vercel.app/"><strong>Live Web Portal</strong></a>
+  &nbsp;•&nbsp;
+  <a href="https://wrist-os-umber.vercel.app/presentation/"><strong>Interactive Presentation Deck</strong></a>
+  &nbsp;•&nbsp;
+  <a href="docs/ARCHITECTURE.md"><strong>Architecture Docs</strong></a>
+  &nbsp;•&nbsp;
+  <a href="docs/SAFETY.md"><strong>Hardware Safety</strong></a>
+</p>
+
+</div>
 
 ---
 
-## 📸 Visual Design Portfolio
+<p align="center">
+  <img src="presentation/public/app/app_homepage.png" alt="WristOS Web Portal Hero" width="100%" />
+</p>
 
-WristOS transforms the PineTime with an OLED deep black aesthetic, signature geometric typography (`wristos_display_60`), vibrant ambient violet wave ribbons, and modular complication cards.
+## Why WristOS?
 
-| Screen | Category | Description |
+Unlocking a phone just to check a single reminder frequently pulls users into 15–20 minutes of notifications and app switching, while traditional AI chatbots forget ongoing routines once a chat window closes.
+
+**WristOS flips that flow:**
+- **Phone as Intelligence Centre**: Handles voice recognition, AI reasoning, and a user-controlled **Knowledge Vault** (`#WORK`, `#HEALTH`, `#ROUTINE`).
+- **Watch for 3-Second Glanceable Clarity**: Surfaces priority tasks, a **Pomodoro Focus Timer** (`25m / 50m / 10m`), live biometrics, and silent haptic alerts directly on your wrist — without picking up your phone.
+
+---
+
+## Visual Showcase
+
+### 1. Custom PineTime Watch OS (`FreeRTOS + LVGL 7`)
+<p align="center">
+  <img src="docs/images/watch_os_showcase.png" alt="WristOS Custom PineTime Watch UI Gallery" width="100%" />
+</p>
+
+<details>
+<summary><strong>Interactive Watch Chassis &amp; All 12+ Built Screens</strong></summary>
+
+<br />
+<p align="center">
+  <img src="presentation/public/app/app_homepage_watch.png" alt="Interactive Smartwatch OS Showcase" width="90%" />
+</p>
+
+| Screen | Category | Highlights |
 | :--- | :--- | :--- |
-| **Minimal Pro (Hero)** | Watch Face | Signature geometric digits, date, dynamic violet silk wave, steps & heart complication cards, brand badge `[W] WristOS`, battery %, BLE indicator. |
-| **Analog Classic** | Watch Face | Clean dial with perimeter hour/minute indices, outline `[W]` badge, white hour/minute hands, purple seconds hand, single-line date `Tue 14`. |
-| **Health Dashboard** | Core App | Real-time HRS3300 heart rate with animated multi-phase ECG waveform line, live BMA421 daily step count, and target arc progress ring. |
-| **Activity Tracker** | Core App | 7-day weekly bar chart showing daily activity trends (M, T, W, T, F, S, S), average steps, and percentage growth. |
-| **Focus Timer** | Core App | Pomodoro timer with 25m / 50m / 10m presets, glowing circular progress arc, haptic pulses, and play/pause/reset controls. |
-| **App Menu (Launcher)** | Core App | 3×2 circular button grid with custom icons and labels (`Activity`, `Health`, `Focus`, `AI`, `Tasks`, `Breathe`), and 3-dot pagination. |
-| **Music Player** | Utility App | Track title, artist, volume/track swipe gestures, circular playback controls (prev, play/pause, next), and violet progress bar. |
-| **Weather** | Utility App | Current temperature (°C), high/low range, condition description, and FontAwesome weather glyphs. |
-| **AI Assistant** | Utility App | Dedicated phone AI voice trigger, Gemini 2.5 smart briefing card, and quick-action launcher buttons (`FOCUS`, `TASKS`, `VAULT`). |
-| **Quick Settings** | System | 2×2 grid of rounded controls: multi-level brightness, flashlight, vibration/DND, and settings launcher. |
-| **Knowledge Vault** | Utility App | Synced micro-notes and personal memory cards tagged by `#HEALTH`, `#WORK`, `#ROUTINE`. |
-| **Daily Tasks** | Utility App | Interactive checklist with priority color accents (`URGENT`, `HIGH`, `NORMAL`, `CALM`) and haptic check feedback. |
+| **Minimal Pro** | Watch Face | Geometric `wristos_display_60` clock, violet silk wave ribbon, steps, BPM, BLE & battery pills. |
+| **Always-On Display** | Power Mode | High-contrast minimal ambient readout for low-power visibility. |
+| **3×2 App Launcher** | Navigation | Smooth touch-swipe grid across `AI`, `Focus`, `Tasks`, `Vault`, `Breathe`, and `Activity`. |
+| **Zen Focus Timer** | Productivity | `25m / 50m / 10m` Pomodoro presets, circular progress ring, and ERM haptic alerts. |
+| **Daily Tasks** | Productivity | Priority-tagged checklist (`URGENT`, `HIGH`, `NORMAL`) synced over BLE GATT. |
+| **AI Voice Trigger** | Intelligence | One-tap watch orb wakes the phone microphone for hands-free voice capture. |
+| **Knowledge Vault** | Memory | Synced quick-reference cards organized by `#HEALTH`, `#WORK`, and `#ROUTINE`. |
+| **Health & Activity** | Biometrics | Live HRS3300 optical heart rate + ECG waveform and BMA421 7-day step analytics. |
+
+</details>
 
 ---
 
-## 🏗️ Architecture & Technology Stack
+### 2. Companion Web Portal & Android App
 
-```
+<table>
+  <tr>
+    <td width="50%">
+      <img src="presentation/public/app/app_assistant.png" alt="WristOS Multimodal Voice AI Assistant" />
+      <p align="center"><strong>Multimodal AI Assistant &amp; Watch Wake Bridge</strong></p>
+    </td>
+    <td width="50%">
+      <img src="presentation/public/app/app_health.png" alt="WristOS Health and Biometrics Analytics" />
+      <p align="center"><strong>Live Steps, Calories &amp; Heart-Rate Analytics</strong></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="presentation/public/app/app_mobile_ai.png" alt="Mobile AI Voice Assistant" width="29%" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="presentation/public/app/app_mobile_dashboard.png" alt="Mobile Companion Dashboard" width="29%" />
+</p>
+
+---
+
+## Architecture & Tech Stack
+
+```text
 WristOS Workspace
-├── firmware/         # C++17 FreeRTOS + LVGL 7 Embedded Firmware for nRF52832
-├── simulator/        # Native SDL2 InfiniSim Desktop Simulator (macOS / Linux)
-├── web/              # React 19 + TypeScript + Tailwind CSS Companion App
-├── app/              # Native Android Companion App (Kotlin + BLE GATT)
-└── docs/             # Architecture, Hardware, Safety, & Protocol documentation
+├── firmware/       # C++17 InfiniTime-based FreeRTOS + LVGL 7 Watch OS (nRF52832)
+├── simulator/      # Native SDL2 InfiniSim desktop simulator (macOS / Linux)
+├── app/            # Native Android Companion App (Kotlin, Jetpack Compose, Room, BLE GATT)
+├── web/            # React 19 + TypeScript + Tailwind CSS + Dexie + Web Bluetooth Portal
+├── supabase/       # PostgreSQL schema & Edge Functions (optional cloud sync/AI proxy)
+├── presentation/   # Interactive 12-slide GSAP presentation & speaker script
+└── docs/           # Hardware pinout, BLE protocol, sensor analysis & OTA safety guides
 ```
 
-### Firmware Specifications
-- **Target Microcontroller**: Nordic Semiconductor nRF52832 (ARM Cortex-M4F @ 64 MHz, 512 KB Flash, 64 KB RAM)
-- **Display**: $240 \times 240$ ST7789 IPS LCD with SPI interface
-- **Graphics Engine**: LVGL v7 with customized memory-optimized display fonts
-- **RTOS**: FreeRTOS with preemptive task scheduling
-- **BLE Stack**: Apache Mynewt NimBLE
-- **Memory Footprint**:
-  - **Flash Usage**: 441,344 bytes / 474,632 bytes (**92.99%**, ~32 KB safety headroom)
-  - **RAM Usage**: 24,204 bytes / 65,536 bytes (**36.93%**, ~41 KB headroom)
+### Hardware & Firmware Specs (`PINE64 PineTime`)
+- **MCU**: Nordic nRF52832 ARM Cortex-M4F @ 64 MHz (`512 KB` Flash, `64 KB` RAM)
+- **Display**: `240 × 240` ST7789 IPS LCD over SPI (`8 MHz`)
+- **Sensors & Haptics**: BMA421 3-axis accelerometer, HRS3300 optical PPG heart-rate sensor, CST816S capacitive touch, ERM vibration motor
+- **Battery**: `170–180 mAh` 3.7V Li-Po (`~25–40 µA` deep sleep draw, internal DC/DC enabled)
+- **Footprint**: `441,344 / 474,632 bytes` Flash (**92.99%**) • `24,204 / 65,536 bytes` RAM (**36.93%**)
+
+### NimBLE GATT Services
+| Service | UUID | Direction | Purpose |
+| :--- | :--- | :--- | :--- |
+| **Current Time Service (CTS)** | `0x1805` | Phone → Watch | Syncs exact date, time, and weekday |
+| **Battery Service (BAS)** | `0x180F` | Watch → Phone | Streams watch battery percentage (`0–100%`) |
+| **Heart Rate Service (HRS)** | `0x180D` | Watch → Phone | Live BPM telemetry notifications |
+| **Alert Notification Service (ANS)** | `0x1811` | Phone → Watch | Pushes smart reminders & filtered alerts |
+| **Immediate Alert Service (IAS)** | `0x1802` | Phone → Watch | Instant haptic buzz & Find My Watch triggers |
+| **MCUBoot OTA DFU** | `00001530-...` | Phone → Watch | Dual-slot wireless firmware updates with rollback |
 
 ---
 
-## 🚀 Getting Started
+## Security & Public Demo Configuration
 
-### 1. Running the Interactive Simulator (Desktop)
-You can run and interact with the full watch firmware locally without touching hardware:
+All personal API keys and backend environment variables have been stripped from this public repository and its compiled APK artifacts (`BuildConfig` defaults to empty strings).
+- Out of the box, both the **Web Portal** and **Android Companion App** run locally using IndexedDB/Room storage and the built-in **Offline Smart NLP Engine**.
+- Users who wish to enable live cloud Gemini calls can supply their own Gemini API key in Settings or configure `.env` / `local.properties` locally.
 
-```bash
-# Build and run the native InfiniSim simulator
-cd simulator
-cmake -B build -S .
-cmake --build build -j$(sysctl -n hw.ncpu)
-./build/infinisim
-```
-- **Mouse**: Drag/swipe across the watch screen or click buttons.
-- **Keys 0–9**: Switch instantly between watch faces and apps.
+---
 
-### 2. Running the Web Companion
-The companion application provides real-time telemetry, AI assistant pairing, and BLE management:
+## Simulator-First Safety (Sealed PineTime)
 
-```bash
-cd web
-npm install
-npm run dev
-```
-Open [http://localhost:3000](http://localhost:3000) in Google Chrome or Edge.
+Because the sealed PineTime hardware has **no exposed SWD/JTAG debug pins**, every WristOS firmware build follows a 3-stage verification flow ([docs/SAFETY.md](docs/SAFETY.md)):
+1. **InfiniSim Desktop Verification**: Test all watch faces, timers, and touch transitions in the native SDL2 simulator.
+2. **Deterministic ARM Docker Build**: Compile reproducible MCUBoot-headered images.
+3. **MCUBoot Test-Swap Rollback Gate**: Stage OTA updates into external flash Slot 1 so unvalidated firmware automatically reverts on reboot.
 
-### 3. Building the Production ARM Firmware (Docker)
-A reproducible Docker environment ensures deterministic binary generation:
+---
+
+## Getting Started
 
 ```bash
+# 1. Run Web Companion locally
+cd web && npm install && npm run dev
+
+# 2. Run Interactive Presentation Deck locally
+cd presentation && npm install && npm run dev
+
+# 3. Run InfiniSim Desktop Simulator (macOS / Linux with SDL2)
+cd simulator && cmake -B build -S . && cmake --build build -j$(sysctl -n hw.ncpu) && ./build/infinisim
+
+# 4. Build ARM Firmware DFU Package (Docker)
 docker run --rm -v $(pwd)/firmware:/sources -w /sources pinetime-build cmake -B build -S .
 docker run --rm -v $(pwd)/firmware:/sources -w /sources pinetime-build cmake --build build -j4
 ```
-Outputs:
-- Primary DFU Zip: `firmware/build/src/pinetime-mcuboot-app-dfu-1.16.0.zip`
-- Headered Binary: `firmware/build/src/pinetime-mcuboot-app-image-1.16.0.bin`
 
 ---
 
-## 🔒 Safety & Sealed PineTime Flashing (Phase 11)
+## Project Credits
 
-> [!IMPORTANT]
-> The physical sealed PineTime cannot be easily recovered via SWD if bricked. WristOS strictly follows MCUBoot test-swap safety protocols.
+Built for **Design Thinking Lab (HSMC-101)** at **Graphic Era Hill University, Dehradun**  
+**Faculty Coordinator:** Dr. Sateesh K. Yadav
 
-### MCUBoot Automatic Rollback
-When flashing via Bluetooth OTA DFU:
-1. The firmware is flashed into secondary storage (Slot 1).
-2. MCUBoot swaps slots in **test mode** upon restart.
-3. If the firmware boots successfully and is validated, the image is marked permanent.
-4. If a crash or watchdog reset occurs before validation, MCUBoot automatically reverts to the previous working firmware on the next reboot.
-
-### Flashing Procedure (OTA DFU)
-See [docs/FLASHING_GUIDE.md](docs/FLASHING_GUIDE.md) for full instructions using:
-1. **Gadgetbridge** (Android)
-2. **WristOS Web Companion** (Google Chrome with Web Bluetooth)
-3. **nRF Connect for Mobile** (iOS / Android)
+| Member | Role |
+| :--- | :--- |
+| **Gaurav Mathpal** | Team Leader • AI & Companion App Architecture |
+| **Daksh Jain** | Firmware Lead • PineTime Watch OS & LVGL 7 UI |
+| **Ashish Sanjay Hatwal** | Product Strategy, Research & QA Lead |
+| **Atharv Santosh Gaikwad** | Watch Integration & NimBLE GATT Layer |
+| **Dhruv Singh Bhandari** | React 19 Web Portal & Companion App |
+| **Arjun Sharma** | Simulator-First Safety & Hardware QA |
+| **Ravikant Kushwah** | Documentation & Deliverables Verification |
 
 ---
 
-## 📜 Documentation Index
+## Documentation Index
 - [Architecture & Memory Layout](docs/ARCHITECTURE.md)
 - [BLE GATT Services & Protocol](docs/BLE_PROTOCOL.md)
 - [Hardware & Pin Mapping](docs/HARDWARE.md)
 - [Sensor Analysis & Drivers](docs/SENSOR_ANALYSIS.md)
 - [Hardware Safety Checklist](docs/SAFETY.md)
 - [Build Environment Setup](docs/BUILD_GUIDE.md)
-- [Development Roadmap](docs/DEVELOPMENT_ROADMAP.md)
 - [Step-by-Step Flashing Guide](docs/FLASHING_GUIDE.md)
-
----
-© 2026 WristOS Project. Based on InfiniTime. Released under GPLv3.
